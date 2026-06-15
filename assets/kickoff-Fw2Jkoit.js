@@ -1,0 +1,1 @@
+import"./style-BRH5RhWX.js";var e=document.getElementById(`kickoff-form`),t=document.getElementById(`form-container`),n=document.getElementById(`success-message`);e.addEventListener(`submit`,function(e){e.preventDefault(),console.log(`Form Submitted`),t.classList.add(`hidden`),n.classList.remove(`hidden`),window.scrollTo({top:0,behavior:`smooth`})});

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Template | QuickPage Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+    <style>
+        :root {
+            --color-primary: #d97706; /* amber-600 */
+            --color-secondary: #451a03; /* amber-950 */
+        }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-sans { font-family: 'Source Sans 3', sans-serif; }
+    </style>
+</head>
+<body class="font-sans text-stone-800 bg-stone-50">
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-sm border-b border-stone-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-serif font-bold text-amber-900">THE GOLDEN TABLE</div>
+            <div class="hidden md:flex gap-8 items-center font-semibold">
+                <a href="#menu" class="hover:text-amber-600">Menu</a>
+                <a href="#about" class="hover:text-amber-600">About</a>
+                <a href="#gallery" class="hover:text-amber-600">Gallery</a>
+                <a href="#contact" class="bg-amber-600 text-white px-6 py-2 rounded-lg hover:bg-amber-700 transition-colors">Book a Table</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="relative h-screen flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=2000" alt="Restaurant Background" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/40"></div>
+            </div>
+            <div class="relative z-10 text-center text-white px-4">
+                <h1 class="text-5xl md:text-8xl font-serif mb-6 leading-tight">Flavor that feels <br> like home.</h1>
+                <p class="text-xl md:text-2xl mb-10 max-w-2xl mx-auto text-stone-200">Experience artisanal cuisine crafted with local ingredients and a touch of passion.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" class="bg-amber-600 text-white px-10 py-4 rounded-xl text-xl font-bold hover:bg-amber-700 transition-all">Reserve Now</a>
+                    <a href="#menu" class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-10 py-4 rounded-xl text-xl font-bold hover:bg-white/20 transition-all">View Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services (Specialties) -->
+        <section id="menu" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-20">
+                    <span class="text-amber-600 font-bold uppercase tracking-widest text-sm">Chef's Selection</span>
+                    <h2 class="text-4xl md:text-5xl font-serif mt-4 mb-6">Our Signature Dishes</h2>
+                    <p class="text-stone-500 text-lg">Every plate tells a story of tradition and innovation.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <div class="group">
+                        <div class="aspect-[3/4] rounded-2xl overflow-hidden mb-6 shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=800" alt="Dish 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold mb-2">Wild Berry Salad</h3>
+                        <p class="text-stone-500 leading-relaxed">Fresh garden greens, hand-picked berries, and our signature balsamic reduction.</p>
+                    </div>
+                    <div class="group">
+                        <div class="aspect-[3/4] rounded-2xl overflow-hidden mb-6 shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7bb7445?auto=format&fit=crop&q=80&w=800" alt="Dish 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold mb-2">Artisanal Pancakes</h3>
+                        <p class="text-stone-500 leading-relaxed">Fluffy, homemade pancakes served with maple syrup and seasonal fruits.</p>
+                    </div>
+                    <div class="group">
+                        <div class="aspect-[3/4] rounded-2xl overflow-hidden mb-6 shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=800" alt="Dish 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold mb-2">Charred Sea Bass</h3>
+                        <p class="text-stone-500 leading-relaxed">Perfectly seared sea bass with roasted vegetables and lemon butter sauce.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="py-24 bg-stone-100 overflow-hidden">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2 relative">
+                    <div class="absolute -inset-4 border-2 border-amber-600/20 translate-x-4 translate-y-4 rounded-2xl"></div>
+                    <img src="https://images.unsplash.com/photo-1550966841-3ee71448f52b?auto=format&fit=crop&q=80&w=1000" alt="Kitchen Scene" class="relative z-10 rounded-2xl shadow-2xl">
+                </div>
+                <div class="md:w-1/2">
+                    <span class="text-amber-600 font-bold uppercase tracking-widest text-sm">Since 1998</span>
+                    <h2 class="text-4xl md:text-5xl font-serif mt-4 mb-8">A passion for perfect ingredients.</h2>
+                    <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+                        We believe that great food starts with great soil. Our team works directly with local farmers to bring you the freshest, most vibrant flavors possible.
+                    </p>
+                    <ul class="space-y-4 text-stone-700">
+                        <li class="flex items-center gap-3">
+                            <span class="text-amber-600">✔</span> 100% Organic Produce
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-amber-600">✔</span> Sustainably Sourced Seafood
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-amber-600">✔</span> Hand-crafted Cocktails
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-serif">Vibe & Atmosphere</h2>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&q=80&w=600" class="rounded-xl aspect-square object-cover shadow-md">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=600" class="rounded-xl aspect-square object-cover shadow-md">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=600" class="rounded-xl aspect-square object-cover shadow-md">
+                    <img src="https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?auto=format&fit=crop&q=80&w=600" class="rounded-xl aspect-square object-cover shadow-md">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/Booking -->
+        <section id="contact" class="py-24 bg-amber-950 text-white">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-16">
+                    <div class="md:w-1/2">
+                        <h2 class="text-4xl md:text-5xl font-serif mb-8 leading-tight">Join us for <br> dinner tonight.</h2>
+                        <p class="text-amber-200/60 mb-10 text-lg">We recommend booking at least 24 hours in advance to guarantee a spot at our table.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <div class="text-2xl">📍</div>
+                                <div>123 Flavor Street, Culinary Heights</div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="text-2xl">📞</div>
+                                <div>(555) 123-4567</div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="text-2xl">✉</div>
+                                <div>hello@goldentable.com</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <form class="bg-white p-8 rounded-2xl text-stone-900 shadow-2xl">
+                            <div class="grid gap-4 mb-6">
+                                <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg border border-stone-200 outline-amber-600 transition-all">
+                                <input type="email" placeholder="Email Address" class="w-full px-4 py-3 rounded-lg border border-stone-200 outline-amber-600 transition-all">
+                                <div class="grid grid-cols-2 gap-4">
+                                    <input type="date" class="w-full px-4 py-3 rounded-lg border border-stone-200 outline-amber-600 transition-all">
+                                    <input type="number" placeholder="Guests" class="w-full px-4 py-3 rounded-lg border border-stone-200 outline-amber-600 transition-all">
+                                </div>
+                                <textarea placeholder="Special Requests" class="w-full px-4 py-3 rounded-lg border border-stone-200 outline-amber-600 transition-all h-24"></textarea>
+                            </div>
+                            <button class="w-full bg-amber-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-amber-700 transition-all shadow-lg shadow-amber-900/20">Book Table</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-12 bg-stone-950 text-stone-500 border-t border-white/5">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-2xl font-serif font-bold text-white mb-6">THE GOLDEN TABLE</div>
+            <p class="mb-8">Crafting memorable experiences since 1998.</p>
+            <div class="flex justify-center gap-8 text-white">
+                <a href="#" class="hover:text-amber-600 transition-colors">Instagram</a>
+                <a href="#" class="hover:text-amber-600 transition-colors">Facebook</a>
+                <a href="#" class="hover:text-amber-600 transition-colors">Yelp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

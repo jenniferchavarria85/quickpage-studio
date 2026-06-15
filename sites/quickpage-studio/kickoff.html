@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Kickoff | QuickPage Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Minimal styles to bridge until Tailwind v4 build */
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="font-['Inter'] antialiased text-slate-900 bg-slate-50">
+    <header class="bg-white border-b border-slate-100 py-6">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="/" class="text-2xl font-bold text-slate-900 flex items-center gap-2">
+                <span class="bg-[#0ea5e9] text-white px-2 py-1 rounded">Q</span>
+                <span>QuickPage <span class="text-slate-400 font-normal">Studio</span></span>
+            </a>
+            <a href="/" class="text-slate-600 hover:text-[#0ea5e9] font-medium transition-colors">← Back to Site</a>
+        </div>
+    </header>
+
+    <main class="py-16 px-4">
+        <div class="max-w-3xl mx-auto">
+            <div class="bg-white shadow-xl rounded-[2rem] overflow-hidden border border-slate-100">
+                <!-- Header -->
+                <div class="bg-slate-900 py-12 px-8 text-center relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-[#0ea5e9]/10 rounded-full blur-2xl -translate-y-1/2 translate-x-1/2"></div>
+                    <h1 class="text-4xl font-bold text-white tracking-tight relative z-10">Project Kickoff</h1>
+                    <p class="mt-4 text-slate-400 relative z-10">Tell us about your business so we can start building.</p>
+                </div>
+
+                <div class="p-8 md:p-12">
+                    <div id="form-container">
+                        <p class="text-slate-600 mb-10 text-center italic">
+                            Welcome! To meet our 48-hour delivery promise, we need a few details. Please be as descriptive as possible.
+                        </p>
+
+                        <form id="kickoff-form" class="space-y-10">
+                            <!-- Section 1: Basic Info -->
+                            <div>
+                                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-3 mb-6">
+                                    <span class="w-8 h-8 bg-[#0ea5e9]/10 text-[#0ea5e9] rounded-full flex items-center justify-center text-sm">1</span>
+                                    Business Basics
+                                </h2>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-700 mb-2 uppercase tracking-wide">Business Name *</label>
+                                        <input type="text" name="businessName" required class="w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:border-[#0ea5e9] focus:ring-4 focus:ring-[#0ea5e9]/10 outline-none transition-all" placeholder="Acme Co.">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-700 mb-2 uppercase tracking-wide">Industry Type *</label>
+                                        <select name="industry" required class="w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:border-[#0ea5e9] focus:ring-4 focus:ring-[#0ea5e9]/10 outline-none transition-all">
+                                            <option value="">Select an industry...</option>
+                                            <option value="restaurant">Restaurant / Cafe</option>
+                                            <option value="contractor">Contractor / Home Services</option>
+                                            <option value="professional">Professional Services</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Section 2: Branding -->
+                            <div>
+                                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-3 mb-6">
+                                    <span class="w-8 h-8 bg-[#0ea5e9]/10 text-[#0ea5e9] rounded-full flex items-center justify-center text-sm">2</span>
+                                    Visual & Branding
+                                </h2>
+                                <div class="space-y-6">
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-700 mb-2 uppercase tracking-wide">Brand Colors</label>
+                                        <input type="text" name="brandColors" class="w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:border-[#0ea5e9] focus:ring-4 focus:ring-[#0ea5e9]/10 outline-none transition-all" placeholder="e.g. Deep Blue and Gold, or Hex codes">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-700 mb-2 uppercase tracking-wide">Logo & Photos</label>
+                                        <textarea name="assets" rows="3" class="w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:border-[#0ea5e9] focus:ring-4 focus:ring-[#0ea5e9]/10 outline-none transition-all" placeholder="Describe your logo or provide a link to a folder (Google Drive/Dropbox) with your logo and photos..."></textarea>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Section 3: Content -->
+                            <div>
+                                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-3 mb-6">
+                                    <span class="w-8 h-8 bg-[#0ea5e9]/10 text-[#0ea5e9] rounded-full flex items-center justify-center text-sm">3</span>
+                                    Website Content
+                                </h2>
+                                <div class="space-y-6">
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-700 mb-2 uppercase tracking-wide">Services Offered *</label>
+                                        <textarea name="services" required rows="3" class="w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:border-[#0ea5e9] focus:ring-4 focus:ring-[#0ea5e9]/10 outline-none transition-all" placeholder="List the services you want to highlight..."></textarea>
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-700 mb-2 uppercase tracking-wide">Tell us about your business</label>
+                                        <textarea name="content" rows="4" class="w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:border-[#0ea5e9] focus:ring-4 focus:ring-[#0ea5e9]/10 outline-none transition-all" placeholder="What makes your business special? Provide any text you want on the site..."></textarea>
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-700 mb-2 uppercase tracking-wide">Pages Needed</label>
+                                        <div class="grid grid-cols-2 gap-4 mt-2">
+                                            <label class="flex items-center space-x-3 cursor-pointer group">
+                                                <input type="checkbox" name="pages" value="Home" checked class="w-5 h-5 rounded border-slate-300 text-[#0ea5e9] focus:ring-[#0ea5e9]">
+                                                <span class="text-slate-600 group-hover:text-slate-900">Home</span>
+                                            </label>
+                                            <label class="flex items-center space-x-3 cursor-pointer group">
+                                                <input type="checkbox" name="pages" value="About" checked class="w-5 h-5 rounded border-slate-300 text-[#0ea5e9] focus:ring-[#0ea5e9]">
+                                                <span class="text-slate-600 group-hover:text-slate-900">About</span>
+                                            </label>
+                                            <label class="flex items-center space-x-3 cursor-pointer group">
+                                                <input type="checkbox" name="pages" value="Services" checked class="w-5 h-5 rounded border-slate-300 text-[#0ea5e9] focus:ring-[#0ea5e9]">
+                                                <span class="text-slate-600 group-hover:text-slate-900">Services</span>
+                                            </label>
+                                            <label class="flex items-center space-x-3 cursor-pointer group">
+                                                <input type="checkbox" name="pages" value="Contact" checked class="w-5 h-5 rounded border-slate-300 text-[#0ea5e9] focus:ring-[#0ea5e9]">
+                                                <span class="text-slate-600 group-hover:text-slate-900">Contact</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Section 4: Domain -->
+                            <div>
+                                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-3 mb-6">
+                                    <span class="w-8 h-8 bg-[#0ea5e9]/10 text-[#0ea5e9] rounded-full flex items-center justify-center text-sm">4</span>
+                                    Launch Details
+                                </h2>
+                                <div>
+                                    <label class="block text-sm font-bold text-slate-700 mb-2 uppercase tracking-wide">Preferred Domain Name</label>
+                                    <input type="text" name="domain" class="w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:border-[#0ea5e9] focus:ring-4 focus:ring-[#0ea5e9]/10 outline-none transition-all" placeholder="e.g. www.acme-construction.com">
+                                    <p class="mt-2 text-xs text-slate-500 italic">Do you already own this domain?</p>
+                                </div>
+                            </div>
+
+                            <!-- Submit -->
+                            <div class="pt-10 border-t border-slate-100">
+                                <button type="submit" class="w-full bg-[#0ea5e9] text-white font-bold py-5 px-6 rounded-2xl hover:bg-[#0369a1] transition-all shadow-lg shadow-[#0ea5e9]/20 transform hover:scale-[1.01] active:scale-100">
+                                    Submit Project Details
+                                </button>
+                                <p class="mt-4 text-center text-sm text-slate-400">By submitting, you agree to our terms of service.</p>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div id="success-message" class="hidden text-center py-16">
+                        <div class="mb-8 inline-flex items-center justify-center w-24 h-24 bg-green-100 text-green-500 rounded-full">
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        </div>
+                        <h3 class="text-3xl font-bold text-slate-900 mb-4">Launch Sequence Initiated!</h3>
+                        <p class="text-xl text-slate-600 mb-10">We've received your details. Our team is already starting on your build. We'll reach out within 24 hours if we need anything else.</p>
+                        <a href="/" class="inline-block bg-slate-900 text-white font-bold px-10 py-4 rounded-xl hover:bg-slate-800 transition-all">Return to Home</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-12 text-center text-slate-400 text-sm">
+        <p>© 2024 QuickPage Studio. All rights reserved.</p>
+    </footer>
+
+    <script type="module">
+        import './src/style.css'
+        
+        const form = document.getElementById('kickoff-form');
+        const container = document.getElementById('form-container');
+        const success = document.getElementById('success-message');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // In a production app, we would send this to an API
+            console.log('Form Submitted');
+            
+            // Show success
+            container.classList.add('hidden');
+            success.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
